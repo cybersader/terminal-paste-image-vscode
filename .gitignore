@@ -42,10 +42,7 @@ jspm_packages/
 .env
 
 # VS Code
-.vscode/settings.json
-.vscode/launch.json
-.vscode/extensions.json
-.vscode/*.code-snippets
+.vscode/
 
 # Local History for Visual Studio Code
 .history/

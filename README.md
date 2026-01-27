@@ -1,27 +1,19 @@
-# Terminal Paste Image
+# VSCode Terminal Image Paste
 
 ![Demo](assets/demo.gif)
 
-A VS Code extension that seamlessly pastes clipboard images directly into your terminal, automatically saving them to your project and inserting the file path. Perfect for Claude Code users and any workflow that requires quick image sharing in terminal environments.
+A VS Code extension that seamlessly pastes clipboard images directly into your terminal, automatically saving them to your project and inserting the file path. Works with Claude Code, OpenCode, and any workflow that requires quick image sharing in terminal environments.
 
-**⭐ If this extension saves you time and makes your workflow smoother, please consider starring the repository! Your support means the world to us and helps the project grow. ⭐**
+> **Note:** This project is a maintained fork of [terminal-paste-image-vscode](https://github.com/doonfrs/terminal-paste-image-vscode) by [Feras Abdalrahman](https://github.com/doonfrs), originally released under the MIT License.
 
-## ☕ Support
-
-If this extension helps you, consider supporting the development:
-
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-☕-orange.svg?style=flat-square)](https://buymeacoffee.com/doonfrs)
-
-**Your support helps maintain and improve this extension!**
-
-## 🚀 Features
+## Features
 
 - **Zero Configuration Required** - Works out of the box across all platforms
 - **Cross-Platform Support** - Windows, macOS, Linux, and WSL/WSL2 compatible
 - **Smart Clipboard Detection** - Automatically detects when images are in your clipboard
 - **Automatic File Management** - Saves images to configurable folder (default: `.cp-images/`) with timestamps
-- **Instant Path Insertion** - Immediately inserts the relative path into your active terminal
-- **Claude Code Optimized** - Perfect for sharing images with Claude Code AI assistant
+- **Instant Path Insertion** - Immediately inserts the path into your active terminal
+- **Terminal AI Tool Ready** - Works with Claude Code, OpenCode, and other terminal-based AI assistants
 - **WSL Integration** - Seamless PowerShell integration for WSL environments
 - **Keyboard Shortcut** - Quick `Ctrl+Alt+V` (Windows/Linux) or `Cmd+Alt+V` (macOS)
 - **Terminal Focus Aware** - Only activates when terminal is in focus
@@ -29,30 +21,22 @@ If this extension helps you, consider supporting the development:
 - **Smart Git Integration** - Automatically adds images folder to .gitignore (configurable)
 - **Customizable Folder Name** - Configure where images are saved (default: `.cp-images/`)
 - **Automatic Cleanup** - Keeps only recent images (default: 10) to prevent folder bloat
+- **Path Format Options** - Choose between relative or absolute paths for terminal output
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Visual Studio Code 1.74.0 or higher
 - For Windows/WSL: PowerShell (included by default)
 - For macOS: `pngpaste` utility (install via `brew install pngpaste`)
 - For Linux: `xclip` utility (install via your package manager)
 
-## 🌟 Show Your Support
+## Use Cases
 
-If you find this extension useful:
-
-- ⭐ **Star this repository** on GitHub
-- 📝 **Leave a review** on the VS Code Marketplace
-- 🐛 **Report issues** or suggest features
-- 💬 **Share** with other developers
-
-## 🎯 Use Cases
-
-### Claude Code Integration
-Perfect for sharing screenshots, diagrams, or images with Claude Code AI assistant:
+### Terminal AI Assistants
+Share screenshots, diagrams, or images with Claude Code, OpenCode, or any terminal-based AI:
 1. Copy any image to clipboard (screenshot, design, diagram)
 2. Press `Ctrl+Alt+V` in terminal
-3. Image path is automatically inserted for Claude Code to reference
+3. Image path is automatically inserted for the AI tool to reference
 
 ### General Development
 - Share UI mockups or designs with team members
@@ -65,13 +49,12 @@ Perfect for sharing screenshots, diagrams, or images with Claude Code AI assista
 - Save and reference images during technical writing
 - Create visual guides and tutorials
 
-
-## ⚙️ Installation
+## Installation
 
 ### From VS Code Marketplace
 1. Open VS Code
 2. Go to Extensions (`Ctrl+Shift+X`)
-3. Search for "Terminal Paste Image"
+3. Search for "VSCode Terminal Image Paste"
 4. Click "Install"
 
 ### From VSIX
@@ -80,8 +63,7 @@ Perfect for sharing screenshots, diagrams, or images with Claude Code AI assista
 3. Press `Ctrl+Shift+P` and type "Install from VSIX"
 4. Select the downloaded file
 
-
-## 🔧 Usage
+## Usage
 
 ### Basic Usage
 1. Copy an image to your clipboard (screenshot, image file, etc.)
@@ -94,11 +76,7 @@ Perfect for sharing screenshots, diagrams, or images with Claude Code AI assista
 - Type "Paste Image to Terminal"
 - Execute the command
 
-### Right-Click Context Menu
-The extension integrates with the command palette and keyboard shortcuts - no additional context menu items.
-
-
-## 🛠️ Platform-Specific Setup
+## Platform-Specific Setup
 
 ### Windows
 - Works out of the box with PowerShell
@@ -128,8 +106,7 @@ sudo dnf install xclip
 sudo pacman -S xclip
 ```
 
-
-## 📁 File Organization
+## File Organization
 
 Images are automatically saved to:
 
@@ -141,14 +118,7 @@ your-project/
 │   └── ...
 ```
 
-Path format inserted in terminal:
-
-```text
-.cp-images/pasted-image-2024-01-15T10-30-45.png
-```
-
-
-## ⌨️ Keyboard Shortcuts
+## Keyboard Shortcuts
 
 | Platform | Shortcut |
 |----------|----------|
@@ -157,8 +127,7 @@ Path format inserted in terminal:
 
 **Note**: Shortcuts only work when terminal is focused to avoid conflicts with normal paste operations.
 
-
-## ⚙️ Configuration
+## Configuration
 
 The extension provides several configuration options that can be customized in VS Code settings:
 
@@ -205,7 +174,7 @@ You can choose between relative and absolute paths for the terminal output:
 
 ```json
 {
-  "terminalPasteImage.pathFormat": "relative"
+  "terminalPasteImage.pathFormat": "absolute"
 }
 ```
 
@@ -230,7 +199,7 @@ By default, the extension keeps only the 10 most recent images to prevent folder
 - Set to a higher number if you need to keep more images
 - Minimum value is 1, maximum is 100
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
 
@@ -241,41 +210,29 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 4. Press `F5` to launch extension development host
 5. Test your changes
 
+## Changelog
 
-## 📝 Changelog
-
-### v0.0.2
+### v0.1.0
+- Forked and rebranded as VSCode Terminal Image Paste
 - Added `pathFormat` setting to choose between relative and absolute paths
 
-### v0.0.1
-- Initial release
+### v0.0.1 (original)
+- Initial release by [Feras Abdalrahman](https://github.com/doonfrs)
 - Cross-platform clipboard image detection
 - Automatic image saving with timestamps
 - Terminal path insertion
 - WSL/WSL2 support
 - Keyboard shortcut integration
-- Configurable folder name (default: `.cp-images/`)
-- Auto .gitignore management
-- Smart git integration settings
-- Automatic image cleanup (keeps last 10 images by default)
-- Configurable maximum image count (1-100)
+- Configurable folder name, auto .gitignore, image cleanup
 
-
-## 🐛 Known Issues
+## Known Issues
 
 - macOS requires `pngpaste` utility for best experience
 - Linux requires `xclip` for clipboard operations
 - Some image formats may need conversion to PNG
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
----
-
-## 💬 Connect
-
-- 🐙 **GitHub**: [@doonfrs](https://github.com/doonfrs)
-- ☕ **Support**: [Buy me a coffee](https://buymeacoffee.com/doonfrs)
-
-**Made with ❤️ for the VS Code and Claude Code community**
+Originally created by [Feras Abdalrahman](https://github.com/doonfrs). Now maintained by [Cybersader](https://github.com/cybersader).
