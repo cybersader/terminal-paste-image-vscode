@@ -1,4 +1,4 @@
-# VSCode Terminal Image Paste
+# Terminal Image Paste
 
 ![Demo](assets/demo.gif)
 
@@ -54,7 +54,7 @@ Share screenshots, diagrams, or images with Claude Code, OpenCode, or any termin
 ### From VS Code Marketplace
 1. Open VS Code
 2. Go to Extensions (`Ctrl+Shift+X`)
-3. Search for "VSCode Terminal Image Paste"
+3. Search for "Terminal Image Paste"
 4. Click "Install"
 
 ### From VSIX
@@ -213,7 +213,7 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 ## Changelog
 
 ### v0.1.0
-- Forked and rebranded as VSCode Terminal Image Paste
+- Forked and rebranded as Terminal Image Paste
 - Added `pathFormat` setting to choose between relative and absolute paths
 
 ### v0.0.1 (original)
