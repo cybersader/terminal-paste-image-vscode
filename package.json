@@ -2,7 +2,7 @@
   "name": "terminal-image-paste",
   "displayName": "Terminal Image Paste",
   "description": "Paste clipboard images directly into terminal with automatic path insertion. Works with Claude Code, OpenCode, and other terminal-based AI tools.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Cybersader"
   },

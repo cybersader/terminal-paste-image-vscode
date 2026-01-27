@@ -1,5 +1,6 @@
 .vscode/**
 .vscode-test/**
+.claude/**
 src/**
 .gitignore
 .yarnrc
@@ -11,3 +12,4 @@ vsc-extension-quickstart.md
 build.sh
 publish.sh
 .github/**
+assets/icon.jpg
